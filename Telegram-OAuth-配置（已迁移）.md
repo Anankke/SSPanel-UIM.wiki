@@ -1,1 +1,0 @@
-文档已迁移至 https://wiki.sspanel.host/#/setup-telegram-oauth
