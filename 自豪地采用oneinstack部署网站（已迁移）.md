@@ -1,1 +1,0 @@
-本文已迁移到 https://wiki.sspanel.host/#/install-using-ois 并进行了重写。
