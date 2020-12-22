@@ -1,1 +1,0 @@
-https://blog.anank.ke/w/SSPanel_with_LNMP
