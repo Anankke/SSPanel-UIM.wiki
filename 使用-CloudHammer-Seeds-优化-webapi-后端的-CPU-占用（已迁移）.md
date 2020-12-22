@@ -1,1 +1,0 @@
-本文已迁移至 https://wiki.sspanel.host/#/use-cloudhammer-seeds-as-webapi
