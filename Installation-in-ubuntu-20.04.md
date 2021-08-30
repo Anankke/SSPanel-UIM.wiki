@@ -12,7 +12,7 @@ apt install -y php-fpm php-mysql php-curl php-gd php-mbstring php-xml php-xmlrpc
 
 请自行将以下所有的 `sspanel` 替换为你想要的文件夹名称。
 
-### **0x41 安装网站程序展开目录**
+### **0x41 安装网站程序**
 
 ```
 cd /var/www/
@@ -28,7 +28,7 @@ php composer.phar install
 
 ```
 
-### **0x42 配置 nginx 配置文件展开目录**
+### **0x42 配置 nginx 配置文件**
 
 移除默認配置文件 default 。
 ```
@@ -61,7 +61,7 @@ server {
 
 至此 Nginx 配置完成。
 
-### **0x43 创建并导入数据库展开目录**
+### **0x43 创建并导入数据库**
 
 ```
 mysql -u root -p
@@ -87,7 +87,7 @@ sed -i '$asql_mode = ""\n' /etc/mysql/mysql.conf.d/mysqld.cnf
 systemctl restart mysql
 ```
 
-### **0x44 配置网站程序展开目录**
+### **0x44 配置网站程序**
 
 ```
 cd /var/www/sspanel/
@@ -100,7 +100,7 @@ vi config/.config.php
 
 虽然并未完成所有配置，但是这个时候网站就可以打开了。
 
-### **0x45 创建管理员并同步用户展开目录**
+### **0x45 创建管理员并同步用户**
 
 依次执行以下命令：
 
@@ -114,7 +114,7 @@ php xcat update
 
 > 如果创建管理员出错请检查 `config/.config.php` 中的数据库连接信息。
 
-### **0x46 配置定时任务展开目录**
+### **0x46 配置定时任务**
 
 执行 `crontab -e` 命令，添加以下四条：
 
