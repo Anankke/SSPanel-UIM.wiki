@@ -3,6 +3,7 @@
 ```
 sudo -i
 apt update -y
+apt upgrade -y
 apt install -y nginx-extras mysql-server python3 python-is-python3 php-fpm
 sleep 2
 apt install -y php-fpm php-mysql php-curl php-gd php-mbstring php-xml php-xmlrpc php-zip php php-json php-bz2 php-bcmath
