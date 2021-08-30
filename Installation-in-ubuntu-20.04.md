@@ -79,7 +79,8 @@ mysql>exit
 
 ### **0x44 修改 sql 模式**
 > 這一步必須做，否則會出現 500 錯誤黑屏。
-給 `/etc/mysql/mysql.conf.d/mysqld.cnf` 末尾追加一行 `sql_mode = ""` 。
+
+給 `/etc/mysql/mysql.conf.d/mysqld.cnf` 文件末尾追加一行 `sql_mode = ""` 。
 ```
 sed -i '$asql_mode = ""\n' /etc/mysql/mysql.conf.d/mysqld.cnf
 ```
