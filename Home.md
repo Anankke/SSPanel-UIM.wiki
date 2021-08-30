@@ -5,3 +5,5 @@ SSPanel UIM Wiki 新项目正式上线！
 
 此处所有 Wiki 都已经完成迁移。此处 Wiki 将被关闭。
 
+在 ubuntu 20.04 裏 [安裝教程](./Installation-in-ubuntu-20.04)
+
