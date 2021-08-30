@@ -1,7 +1,7 @@
 ## Install `LEMP`
+請首先用 `sudo -i` 命令切換到 `root` 權限，再往下進行。
 
 ```
-sudo -i
 apt update -y
 apt upgrade -y
 apt install -y nginx-extras mysql-server python3 python-is-python3 php-fpm
