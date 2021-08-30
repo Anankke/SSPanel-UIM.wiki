@@ -8,7 +8,7 @@ sleep 2
 apt install -y php-fpm php-mysql php-curl php-gd php-mbstring php-xml php-xmlrpc php-zip php php-json php-bz2 php-bcmath
 ```
 
-## **部署 SSPanel 魔改版展开目录**
+## **部署 SSPanel 魔改版**
 
 请自行将以下所有的 `sspanel` 替换为你想要的文件夹名称。
 
