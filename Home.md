@@ -1,2 +1,1 @@
-- SSPanel UIM 新的 Wiki：https://wiki.sspanel.org
-- Wiki 仓库地址：https://github.com/SSPanel-UIM/Wiki
+
